@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Tabulate</name>
+    </assembly>
+    <members>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.IsConverter(Umbraco.Cms.Core.Models.PublishedContent.IPublishedPropertyType)">
+            <summary>
+            
+            </summary>
+            <param name="propertyType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.GetPropertyValueType(Umbraco.Cms.Core.Models.PublishedContent.IPublishedPropertyType)">
+            <summary>
+            
+            </summary>
+            <param name="propertyType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.IsValue(System.Object,Umbraco.Cms.Core.PropertyEditors.PropertyValueLevel)">
+            <summary>
+            
+            </summary>
+            <param name="value"></param>
+            <param name="level"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.ConvertSourceToIntermediate(Umbraco.Cms.Core.Models.PublishedContent.IPublishedElement,Umbraco.Cms.Core.Models.PublishedContent.IPublishedPropertyType,System.Object,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="owner"></param>
+            <param name="propertyType"></param>
+            <param name="source"></param>
+            <param name="preview"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.ConvertIntermediateToObject(Umbraco.Cms.Core.Models.PublishedContent.IPublishedElement,Umbraco.Cms.Core.Models.PublishedContent.IPublishedPropertyType,Umbraco.Cms.Core.PropertyEditors.PropertyCacheLevel,System.Object,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="owner"></param>
+            <param name="propertyType"></param>
+            <param name="referenceCacheLevel"></param>
+            <param name="inter"></param>
+            <param name="preview"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.ConvertIntermediateToXPath(Umbraco.Cms.Core.Models.PublishedContent.IPublishedElement,Umbraco.Cms.Core.Models.PublishedContent.IPublishedPropertyType,Umbraco.Cms.Core.PropertyEditors.PropertyCacheLevel,System.Object,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="owner"></param>
+            <param name="propertyType"></param>
+            <param name="referenceCacheLevel"></param>
+            <param name="source"></param>
+            <param name="preview"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.Editor.TabulateValueConverter.GetPropertyCacheLevel(Umbraco.Cms.Core.Models.PublishedContent.IPublishedPropertyType)">
+            <summary>
+            
+            </summary>
+            <param name="propertyType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Tabulate.ManifestFilter.Filter(System.Collections.Generic.List{Umbraco.Cms.Core.Manifest.PackageManifest})">
+            <inheritdoc/>
+        </member>
+        <member name="T:Tabulate.Models.RowModel">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Tabulate.Models.RowModel.#ctor(Newtonsoft.Json.Linq.JObject)">
+            <summary>
+            
+            </summary>
+            <param name="row"></param>
+        </member>
+        <member name="P:Tabulate.Models.SettingsModel.OrderBy">
+            <summary>
+            A, D or M for Ascending, Descending or Manual, respectively
+            TODO => make this an enum
+            </summary>
+        </member>
+    </members>
+</doc>

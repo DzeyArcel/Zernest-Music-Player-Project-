@@ -1,0 +1,84 @@
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Interop.WMPLib.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music player 15.csproj.ResolveComReference.cache
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Avalonia\Resources.Inputs.cache
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Avalonia\resources
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music_player_15.Form1.resources
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music_player_15.Properties.Resources.resources
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music player 15.csproj.GenerateResource.cache
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music player 15.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music player 15.csproj.CoreCompileInputs.cache
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Zernest Player.exe.config
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Zernest Player.exe.manifest
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Zernest Player.application
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Zernest Player.exe
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Zernest Player.pdb
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Base.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Controls.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.DesignerSupport.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Dialogs.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Fonts.Inter.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Markup.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Markup.Xaml.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Metal.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.MicroCom.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.OpenGL.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Remote.Protocol.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Vulkan.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Bunifu.Licensing.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\MicroCom.Runtime.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\RestSharp.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Siticone.Desktop.UI.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Buffers.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.CodeDom.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Memory.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Text.Json.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.ValueTuple.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Tabulate.NET.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\TagLibSharp.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Base.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Controls.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.DesignerSupport.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Dialogs.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Fonts.Inter.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Markup.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Markup.Xaml.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Metal.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.MicroCom.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.OpenGL.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Remote.Protocol.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Avalonia.Vulkan.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\RestSharp.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Buffers.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.CodeDom.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Memory.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Text.Json.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\System.ValueTuple.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\TagLibSharp.pdb
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\TagLibSharp.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\Interop.WMPLib.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Avalonia\Zernest Player.exe
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Avalonia\Zernest Player.pdb
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Zernest Player.TrustInfo.xml
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Zernest Player.exe.manifest
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\Zernest Player.application
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music player 15.csproj.CopyComplete
+C:\Users\Dzey Arcel\source\repos\music player 15\music player 15\obj\Debug\music player 15.csproj.AssemblyReference.cache
